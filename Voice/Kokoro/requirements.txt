@@ -1,0 +1,7 @@
+# Voice server (Kokoro-82M on CPU). Model files kokoro-v1.0.onnx and voices-v1.0.bin are downloaded separately.
+kokoro-onnx
+fastapi
+uvicorn
+pydantic
+numpy
+soundfile

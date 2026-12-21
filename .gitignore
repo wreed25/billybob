@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Personal settings and secrets (never committed). Keys live in Windows Credential Manager.
+HandsFree/settings.json
+HandsFree/personality.txt
+HandsFree/claude_spend.json
+.env
+
+# Runtime output
+*.log
+heartbeat.txt
+Reports/
+tests/results_*.json
+
+# Models and voice files (downloaded separately)
+*.gguf
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth

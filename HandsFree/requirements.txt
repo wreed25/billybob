@@ -1,0 +1,15 @@
+# Hands-free app (Python 3.11, Windows)
+requests
+numpy
+scipy
+sounddevice
+soundfile
+faster-whisper      # speech-to-text (small.en + tiny.en wake check)
+openwakeword        # bundles the Silero voice detector used for speech start/stop
+livekit             # WebRTC audio processing: echo cancellation
+keyring             # Windows Credential Manager for API keys
+ddgs                # free web search
+mss                 # one screenshot, on request only
+Pillow
+pywebview           # the HUD window
+pyyaml              # ngrok config tool

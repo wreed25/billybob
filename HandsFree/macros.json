@@ -1,0 +1,6 @@
+{
+  "_how_to_edit": "Say 'BillyBob, <name> mode'. Each step is a target from desktop.py: chrome, excel, vs code, n8n, etsy, gmail, aol, billybob, downloads. Add your own modes below.",
+  "work":  ["n8n", "vs code", "billybob"],
+  "shop":  ["etsy", "gmail"],
+  "inbox": ["gmail", "aol"]
+}

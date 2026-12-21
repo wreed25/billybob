@@ -1,0 +1,6 @@
+{
+  "home": {"name": "Hartford, CT", "short": "Hartford", "lat": 41.7658, "lon": -72.6734},
+  "tunnel_url": "https://your-tunnel.ngrok-free.app",
+  "etsy_keystring": "your-etsy-app-keystring",
+  "openwebui_library_id": "your-knowledge-collection-id"
+}
